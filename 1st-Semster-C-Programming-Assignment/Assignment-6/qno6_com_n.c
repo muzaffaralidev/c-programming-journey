@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
-// Write a program to compare the first n characters of two strings
 
+// 6. Write a program to compare the first n characters of two strings
 
 void main(void){
     char s1[20];

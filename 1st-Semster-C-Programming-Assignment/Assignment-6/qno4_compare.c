@@ -1,18 +1,16 @@
 #include <stdio.h>
 #include <string.h>
 
-// Compare two strings and identify the lexicographically greater string.
-
+// 4. Write a C program to compare two strings and print whether they are equal, or which one is lexicographically greater.
 void main(void){
     char s1[20];
     char s2[20];
     int compare;
 
-    // Initialize the strings to compare.
+
     strcpy(s1,"AAA");
     strcpy(s2,"KKK");
 
-    // strcmp returns zero, a positive value, or a negative value.
     compare = strcmp(s1,s2);
 
     if(compare == 0){

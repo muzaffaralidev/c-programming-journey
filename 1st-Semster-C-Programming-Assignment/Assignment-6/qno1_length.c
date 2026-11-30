@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 
-// Read a string and display it with its length.
+//Q1. Write a C program that reads a string from the user and displays it along with its length using strlen(). 
 
 void main(void){
     char user_data[30];
@@ -10,7 +10,6 @@ void main(void){
     printf("Enter some data : ");
     gets(user_data);
 
-    // Calculate and print the number of characters in the entered string.
     length = strlen(user_data);
     printf("user data is '%s' and  lenght is '%d'",user_data,length);
 }

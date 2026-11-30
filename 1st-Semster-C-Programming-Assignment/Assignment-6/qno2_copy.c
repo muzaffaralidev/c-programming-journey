@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 
-// Copy one string into another and display both values.
+//Q2. Write a C program to copy one string into another and then display both strings. 
 
 void main(void){
     char s1[20];
@@ -10,7 +10,6 @@ void main(void){
     printf("Enter some data : ");
     gets(s2);
 
-    // Copy the entered string into a second character array.
     strcpy(s1,s2);
 
     printf("string 1 %s\n",s1);
