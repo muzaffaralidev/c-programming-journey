@@ -3,7 +3,7 @@
 1. Write a program to declare an integer variable, store its address in a pointer, and display
 the variable's value and its address stored in the pointer.
 */
-
+ 
 #include <stdio.h>
 
 int main()

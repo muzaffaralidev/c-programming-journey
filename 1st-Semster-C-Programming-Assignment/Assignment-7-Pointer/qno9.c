@@ -4,18 +4,7 @@
 */
 
 #include <stdio.h>
-
-void factorial(int n, int *result)
-{
-    int i;
-
-    *result = 1;
-
-    for(i = 1; i <= n; i++)
-    {
-        *result = *result * i;
-    }
-}
+void factorial(int n, int *result);
 
 int main()
 {
@@ -36,4 +25,17 @@ int main()
     }
 
     return 0;
+}
+
+
+void factorial(int n, int *result)
+{
+    int i;
+
+    *result = 1;
+
+    for(i = 1; i <= n; i++)
+    {
+        *result = *result * i;
+    }
 }

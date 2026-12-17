@@ -5,6 +5,16 @@ function.
 */
 
 #include <stdio.h>
+void calculate(int a[], int n);
+
+int main()
+{
+    int a[5] = {10, 20, 30, 40, 50};
+
+    calculate(a, 5);
+
+    return 0;
+}
 
 void calculate(int a[], int n)
 {
@@ -20,13 +30,4 @@ void calculate(int a[], int n)
 
     printf("Sum = %d\n", sum);
     printf("Average = %.2f\n", average);
-}
-
-int main()
-{
-    int a[5] = {10, 20, 30, 40, 50};
-
-    calculate(a, 5);
-
-    return 0;
 }

@@ -5,15 +5,7 @@ function.
 */
 
 #include <stdio.h>
-
-void swap(int *a, int *b)
-{
-    int temp;
-
-    temp = *a;
-    *a = *b;
-    *b = temp;
-}
+void swap(int *a, int *b);
 
 int main()
 {
@@ -26,4 +18,14 @@ int main()
     printf("y = %d\n", y);
 
     return 0;
+}
+
+
+void swap(int *a, int *b)
+{
+    int temp;
+
+    temp = *a;
+    *a = *b;
+    *b = temp;
 }

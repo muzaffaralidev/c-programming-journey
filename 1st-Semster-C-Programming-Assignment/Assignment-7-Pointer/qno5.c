@@ -1,7 +1,7 @@
 
 /*
-5. Write a program to perform addition, subtraction, multiplication, and division of two
-numbers using pointers.
+5. Write a program to perform addition, subtraction, multiplication,
+   and division of two numbers using pointers.
 */
 
 #include <stdio.h>

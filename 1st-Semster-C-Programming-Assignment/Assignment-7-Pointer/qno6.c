@@ -5,8 +5,7 @@ pointer notation.
 */
 
 #include <stdio.h>
-
-int main()
+void main(void)
 {
     int a[5];
     int *p;
@@ -27,6 +26,4 @@ int main()
     {
         printf("%d\n", *(p + i));
     }
-
-    return 0;
 }
